@@ -97,7 +97,7 @@ except ImportError:
     def wigner_D_matrix(l, e0, e1, e2, field):
         if field == 'real':
             return wigner_D_real(l, e0, e1, e2)
-        return NotImplementedError()
+        raise NotImplementedError()
 
 
 __all__ = [
